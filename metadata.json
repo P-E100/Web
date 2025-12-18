@@ -1,0 +1,8 @@
+{
+  "name": "YNet Surf ISP Management System",
+  "description": "A comprehensive React-based ISP management system featuring a public landing page, client portal, and admin dashboard for YNet Surf.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
